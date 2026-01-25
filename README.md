@@ -1,2 +1,4 @@
-# digit-recognition
-MNIST
+# Handwritten Digit Recognition
+
+a classic tensorflow project
+
